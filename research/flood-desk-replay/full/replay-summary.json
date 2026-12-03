@@ -1,0 +1,599 @@
+{
+  "forecast_status": {
+    "incomplete four-model precipitation window": 62,
+    "fixed forecast run unavailable": 12,
+    "scored": 990,
+    "fixed-run weather fields incomplete": 2
+  },
+  "selected_on_dev": {
+    "0": {
+      "model": "baseline",
+      "threshold": 0.15,
+      "days": 628,
+      "caught": 8,
+      "events": 10,
+      "false_days": 29,
+      "false_per_year": 16.87
+    },
+    "12": {
+      "model": "baseline",
+      "threshold": 0.15,
+      "days": 628,
+      "caught": 8,
+      "events": 10,
+      "false_days": 29,
+      "false_per_year": 16.87
+    },
+    "recall": {
+      "model": "blend",
+      "threshold": 0.045,
+      "days": 628,
+      "caught": 10,
+      "events": 10,
+      "false_days": 66,
+      "false_per_year": 38.39
+    }
+  },
+  "metrics": {
+    "strict": {
+      "development": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 29,
+          "false_per_year": 16.87
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 40,
+          "false_per_year": 23.26
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 65,
+          "false_per_year": 37.8
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 6,
+          "events": 10,
+          "false_days": 29,
+          "false_per_year": 16.87
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 5,
+          "events": 10,
+          "false_days": 25,
+          "false_per_year": 14.54
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 75,
+          "false_per_year": 43.62
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 38,
+          "false_per_year": 22.1
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 29,
+          "false_per_year": 16.87
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 628,
+          "caught": 8,
+          "events": 10,
+          "false_days": 29,
+          "false_per_year": 16.87
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 628,
+          "caught": 10,
+          "events": 10,
+          "false_days": 66,
+          "false_per_year": 38.39
+        }
+      },
+      "test": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 4,
+          "events": 6,
+          "false_days": 10,
+          "false_per_year": 22.14
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 165,
+          "caught": 4,
+          "events": 6,
+          "false_days": 15,
+          "false_per_year": 33.2
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 165,
+          "caught": 6,
+          "events": 6,
+          "false_days": 25,
+          "false_per_year": 55.34
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 3,
+          "events": 6,
+          "false_days": 10,
+          "false_per_year": 22.14
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 2,
+          "events": 6,
+          "false_days": 10,
+          "false_per_year": 22.14
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 6,
+          "events": 6,
+          "false_days": 21,
+          "false_per_year": 46.49
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 5,
+          "events": 6,
+          "false_days": 14,
+          "false_per_year": 30.99
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 4,
+          "events": 6,
+          "false_days": 10,
+          "false_per_year": 22.14
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 165,
+          "caught": 4,
+          "events": 6,
+          "false_days": 10,
+          "false_per_year": 22.14
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 165,
+          "caught": 6,
+          "events": 6,
+          "false_days": 29,
+          "false_per_year": 64.2
+        }
+      },
+      "all": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 12,
+          "events": 16,
+          "false_days": 39,
+          "false_per_year": 17.94
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 794,
+          "caught": 12,
+          "events": 16,
+          "false_days": 55,
+          "false_per_year": 25.3
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 794,
+          "caught": 14,
+          "events": 16,
+          "false_days": 90,
+          "false_per_year": 41.4
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 9,
+          "events": 16,
+          "false_days": 39,
+          "false_per_year": 17.94
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 7,
+          "events": 16,
+          "false_days": 35,
+          "false_per_year": 16.1
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 14,
+          "events": 16,
+          "false_days": 96,
+          "false_per_year": 44.16
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 13,
+          "events": 16,
+          "false_days": 52,
+          "false_per_year": 23.92
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 12,
+          "events": 16,
+          "false_days": 39,
+          "false_per_year": 17.94
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 794,
+          "caught": 12,
+          "events": 16,
+          "false_days": 39,
+          "false_per_year": 17.94
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 794,
+          "caught": 16,
+          "events": 16,
+          "false_days": 95,
+          "false_per_year": 43.7
+        }
+      }
+    },
+    "18hours": {
+      "development": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 30,
+          "false_per_year": 16.78
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 42,
+          "false_per_year": 23.49
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 69,
+          "false_per_year": 38.59
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 6,
+          "events": 10,
+          "false_days": 30,
+          "false_per_year": 16.78
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 5,
+          "events": 10,
+          "false_days": 27,
+          "false_per_year": 15.1
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 79,
+          "false_per_year": 44.19
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 39,
+          "false_per_year": 21.81
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 30,
+          "false_per_year": 16.78
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 653,
+          "caught": 8,
+          "events": 10,
+          "false_days": 30,
+          "false_per_year": 16.78
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 653,
+          "caught": 10,
+          "events": 10,
+          "false_days": 71,
+          "false_per_year": 39.71
+        }
+      },
+      "test": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 6,
+          "events": 9,
+          "false_days": 19,
+          "false_per_year": 20.97
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 331,
+          "caught": 6,
+          "events": 9,
+          "false_days": 26,
+          "false_per_year": 28.69
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 331,
+          "caught": 8,
+          "events": 9,
+          "false_days": 40,
+          "false_per_year": 44.14
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 5,
+          "events": 9,
+          "false_days": 18,
+          "false_per_year": 19.86
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 4,
+          "events": 9,
+          "false_days": 18,
+          "false_per_year": 19.86
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 9,
+          "events": 9,
+          "false_days": 41,
+          "false_per_year": 45.24
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 7,
+          "events": 9,
+          "false_days": 24,
+          "false_per_year": 26.48
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 6,
+          "events": 9,
+          "false_days": 19,
+          "false_per_year": 20.97
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 331,
+          "caught": 6,
+          "events": 9,
+          "false_days": 19,
+          "false_per_year": 20.97
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 331,
+          "caught": 9,
+          "events": 9,
+          "false_days": 47,
+          "false_per_year": 51.86
+        }
+      },
+      "all": {
+        "current": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 14,
+          "events": 19,
+          "false_days": 49,
+          "false_per_year": 18.17
+        },
+        "ten_percent": {
+          "model": "baseline",
+          "threshold": 0.1,
+          "days": 985,
+          "caught": 14,
+          "events": 19,
+          "false_days": 68,
+          "false_per_year": 25.22
+        },
+        "five_percent": {
+          "model": "baseline",
+          "threshold": 0.05,
+          "days": 985,
+          "caught": 16,
+          "events": 19,
+          "false_days": 109,
+          "false_per_year": 40.42
+        },
+        "blend_15pct": {
+          "model": "blend",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 11,
+          "events": 19,
+          "false_days": 48,
+          "false_per_year": 17.8
+        },
+        "newRun_15pct": {
+          "model": "newRun",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 9,
+          "events": 19,
+          "false_days": 45,
+          "false_per_year": 16.69
+        },
+        "wettest_15pct": {
+          "model": "wettest",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 17,
+          "events": 19,
+          "false_days": 120,
+          "false_per_year": 44.5
+        },
+        "gauge_15pct": {
+          "model": "gauge",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 15,
+          "events": 19,
+          "false_days": 63,
+          "false_per_year": 23.36
+        },
+        "selected_plus_0": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 14,
+          "events": 19,
+          "false_days": 49,
+          "false_per_year": 18.17
+        },
+        "selected_plus_12": {
+          "model": "baseline",
+          "threshold": 0.15,
+          "days": 985,
+          "caught": 14,
+          "events": 19,
+          "false_days": 49,
+          "false_per_year": 18.17
+        },
+        "selected_plus_recall": {
+          "model": "blend",
+          "threshold": 0.045,
+          "days": 985,
+          "caught": 19,
+          "events": 19,
+          "false_days": 118,
+          "false_per_year": 43.76
+        }
+      }
+    }
+  },
+  "observed_onsets": 16,
+  "high_days_after_gaps": [
+    "2026-03-09"
+  ]
+}

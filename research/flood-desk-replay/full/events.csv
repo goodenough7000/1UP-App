@@ -1,0 +1,22 @@
+onset,strict_onset,secondary_onset,mean_level_m,opening,base_pct,event_morning_pct,forecast_opening_rain_mm,forecast_onset_rain_mm,measured_opening_rain_mm,measured_onset_rain_mm,measured_rain_counterfactual_pct,diagnosis
+2024-01-10,False,True,78.099,2024-01-09,,,,,33.6,0,,No eligible prior-morning forecast.
+2024-01-26,False,True,78.297,2024-01-25,,,,,6.666666666666667,14.733333333333334,,No eligible prior-morning forecast.
+2024-04-03,True,True,78.454,2024-04-02,66.086,96.269,5.875,34.27499999999999,8.566666666666666,42.6,86.32,Watch issued the morning before.
+2024-04-12,True,True,78.241,2024-04-11,88.559,70.127,23.2,13.675,30.03333333333333,11.133333333333333,92.993,Watch issued the morning before.
+2024-05-27,True,True,78.216,2024-05-26,2.738,8.504,0,15.600000000000001,9.100000000000001,26.133333333333333,46.372,Using measured rain totals for these two dates would have raised the score above Watch.
+2024-07-10,True,True,78.099,2024-07-09,2.548,69.885,0.875,21.074999999999996,8.066666666666666,38.06666666666667,43.329,Using measured rain totals for these two dates would have raised the score above Watch.
+2024-07-16,True,True,78.922,2024-07-15,30.299,10.878,7.300000000000001,21.500000000000007,20.8,83.13333333333333,99.62,Watch issued the morning before.
+2024-08-17,True,True,78.328,2024-08-16,15.311,53.372,8.625,15.9,3.2333333333333334,74.53333333333333,93.891,Watch issued the morning before.
+2025-03-16,True,True,78.102,2025-03-15,42.87,62.973,2.9499999999999997,17.675,5.266666666666667,16.433333333333334,51.876,Watch issued the morning before.
+2025-04-03,True,True,78.753,2025-04-02,66.101,89.481,20.674999999999997,11.149999999999999,38.0,6.733333333333333,90.317,Watch issued the morning before.
+2025-05-22,True,True,78.222,2025-05-21,74.675,88.349,13.05,24.65,22.833333333333332,16.933333333333334,82.183,Watch issued the morning before.
+2025-12-29,True,True,78.212,2025-12-28,96.287,80.876,28.299999999999997,15.3,37.5,1.2333333333333334,94.598,Watch issued the morning before.
+2026-03-08,False,True,78.099,2026-03-07,94.908,87.858,25.200000000000003,0,4.4,0,22.136,Watch issued the morning before.
+2026-03-11,True,True,78.096,2026-03-10,68.96,49.351,3.4499999999999997,21.325,2.2666666666666666,12.9,33.099,Watch issued the morning before.
+2026-03-31,True,True,78.147,2026-03-30,7.23,30.919,0,24.199999999999996,6.533333333333333,26.633333333333333,36.6,Using measured rain totals for these two dates would have raised the score above Watch.
+2026-04-05,True,True,78.091,2026-04-04,18.936,8.842,9.799999999999999,3.424999999999999,14.866666666666667,0.23333333333333334,26.418,Watch issued the morning before.
+2026-04-15,True,True,78.185,2026-04-14,36.37,34.601,9.350000000000005,15.275,23.8,14.6,79.089,Watch issued the morning before.
+2026-04-17,True,True,78.099,2026-04-16,8.084,2.723,6.150000000000001,0.825,6.6,0,7.752,Measured two-day rain totals alone still leave the score below Watch. Other causes unresolved.
+2026-06-18,True,True,78.424,2026-06-17,35.695,64.594,6.949999999999999,21.85,17.7,29.633333333333333,84.054,Watch issued the morning before.
+2026-08-31,False,True,78.09,2026-08-30,2.493,9.785,3.1999999999999997,10.075,0.95,17.0,3.611,Measured two-day rain totals alone still leave the score below Watch. Other causes unresolved.
+2026-09-02,False,True,78.714,2026-09-01,34.077,4.386,3.0499999999999994,21.275000000000002,0,51.4,73.181,Watch issued the morning before.

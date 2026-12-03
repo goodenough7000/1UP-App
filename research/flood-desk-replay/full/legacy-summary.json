@@ -1,0 +1,26 @@
+[
+  {
+    "threshold": 0.15,
+    "ahead": 17,
+    "events": 20,
+    "days": 1460,
+    "falseDays": 44,
+    "falseDaysPerYear": 11.007534246575343
+  },
+  {
+    "threshold": 0.1,
+    "ahead": 19,
+    "events": 20,
+    "days": 1460,
+    "falseDays": 64,
+    "falseDaysPerYear": 16.01095890410959
+  },
+  {
+    "threshold": 0.05,
+    "ahead": 20,
+    "events": 20,
+    "days": 1460,
+    "falseDays": 127,
+    "falseDaysPerYear": 31.771746575342465
+  }
+]
